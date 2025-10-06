@@ -1,0 +1,1472 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<zabbix_export>
+    <version>7.4</version>
+    <template_groups>
+        <template_group>
+            <uuid>7df96b18c230490a9a0a9e2307226338</uuid>
+            <name>Templates</name>
+        </template_group>
+    </template_groups>
+    <templates>
+        <template>
+            <uuid>02b5701d3ed04e15ab0499bf0449519d</uuid>
+            <template>ZPDU_v2</template>
+            <name>ZPDU_v2</name>
+            <groups>
+                <group>
+                    <name>Templates</name>
+                </group>
+            </groups>
+            <items>
+                <item>
+                    <uuid>681e87aac23e430b8d20bea22f7df33a</uuid>
+                    <name>masterBuzzerSwitch</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.1.9.0</snmp_oid>
+                    <key>PDU.masterBuzzerSwitch</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>CHAR</value_type>
+                    <description>This is device buzzer switch.</description>
+                    <tags>
+                        <tag>
+                            <tag>Information</tag>
+                            <value>Общая информация устройства</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>4d142e57f2f74fbb8ee176f860689837</uuid>
+                    <name>masterCircuitOneBreaker</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.1.0</snmp_oid>
+                    <key>PDU.masterCircuitOneBreaker</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>CHAR</value_type>
+                    <description>The circuit one breaker</description>
+                    <tags>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>76ed87faed7d4df081c905f487e8d51c</uuid>
+                    <name>masterCircuitOneCurrent</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.3.0</snmp_oid>
+                    <key>PDU.masterCircuitOneCurrent</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>FLOAT</value_type>
+                    <units>А</units>
+                    <description>The current of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>e561a188033942158d45ca10e4cebdf3</uuid>
+                    <name>masterCircuitOneCurrentMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.10.0</snmp_oid>
+                    <key>PDU.masterCircuitOneCurrentMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The max current of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>095e91b54e584776afea81415922d33d</uuid>
+                    <name>masterCircuitOneCurrentMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.9.0</snmp_oid>
+                    <key>PDU.masterCircuitOneCurrentMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The max critical current of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>cc025a2a56cc4af5b4633a5aaeae6448</uuid>
+                    <name>masterCircuitOneCurrentMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.7.0</snmp_oid>
+                    <key>PDU.masterCircuitOneCurrentMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The min current of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>8a274d87dcad4ea09e1fac50c9db2aa9</uuid>
+                    <name>masterCircuitOneCurrentMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.8.0</snmp_oid>
+                    <key>PDU.masterCircuitOneCurrentMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The min critical current of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>52f956cd4dbd4680bfeb598154dd73af</uuid>
+                    <name>masterCircuitOneEnergy</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.5.0</snmp_oid>
+                    <key>PDU.masterCircuitOneEnergy</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>FLOAT</value_type>
+                    <units>кВТ</units>
+                    <description>The energy of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>Energy</tag>
+                            <value>Энергопотребление</value>
+                        </tag>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>e5342eb9fabb4611b0506c837095e80c</uuid>
+                    <name>masterCircuitOneManagementBit</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.2.0</snmp_oid>
+                    <key>PDU.masterCircuitOneManagementBit</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>CHAR</value_type>
+                    <description>The managerment bits of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>307f72afe44641449c2f3b4cd4b70817</uuid>
+                    <name>masterCircuitOnePower</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.6.0</snmp_oid>
+                    <key>PDU.masterCircuitOnePower</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <trends>0</trends>
+                    <units>ВА</units>
+                    <description>The power of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>Power</tag>
+                            <value>Полная мощность</value>
+                        </tag>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>e72a9f6051294dadbec5adfd2d0b6f7d</uuid>
+                    <name>masterCircuitOneVoltage</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.1.4.0</snmp_oid>
+                    <key>PDU.masterCircuitOneVoltage</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>В</units>
+                    <description>The voltage of circuit one</description>
+                    <tags>
+                        <tag>
+                            <tag>Voltage</tag>
+                            <value>Входное напряжение</value>
+                        </tag>
+                        <tag>
+                            <tag>С1</tag>
+                            <value>Параметры контура розеток 1-21</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>f75627fa96f74dfbb3a16d973ad7fc1d</uuid>
+                    <name>masterCircuitTwoBreaker</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.1.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoBreaker</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>CHAR</value_type>
+                    <description>The circuit breaker two</description>
+                    <tags>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>11716d68972a4490a0e7fec9bdbb43f9</uuid>
+                    <name>masterCircuitTwoCurrent</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.3.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoCurrent</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>FLOAT</value_type>
+                    <units>А</units>
+                    <description>The current of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>618ba1b7d9294bb6b5a802bc86efc17f</uuid>
+                    <name>masterCircuitTwoCurrentMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.10.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoCurrentMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The max current of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>fab7ec75ae5f4d50993d6072789dd82d</uuid>
+                    <name>masterCircuitTwoCurrentMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.9.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoCurrentMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The max critical current of phase two</description>
+                    <tags>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>f39bda2e2b5e41bdbf4bfac28c72a593</uuid>
+                    <name>masterCircuitTwoCurrentMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.7.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoCurrentMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The min current of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>010fe420f5b0400ebaff3d26fc419677</uuid>
+                    <name>masterCircuitTwoCurrentMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.8.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoCurrentMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The min critical current of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>64b350bbeeef43fca4ae6f052b7ac18f</uuid>
+                    <name>masterCircuitTwoEnergy</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.5.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoEnergy</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>кВТ</units>
+                    <description>The energy of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>Energy</tag>
+                            <value>Энергопотребление</value>
+                        </tag>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>f752347e865d4335a7bfd3bfc50bec53</uuid>
+                    <name>masterCircuitTwoManagementBit</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.2.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoManagementBit</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>CHAR</value_type>
+                    <description>The managerment bits of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>2b08edc179534ab7af060a0d20ab66f5</uuid>
+                    <name>masterCircuitTwoPower</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.6.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoPower</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>ВА</units>
+                    <description>The power of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>Power</tag>
+                            <value>Полная мощность</value>
+                        </tag>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>e9334f3e258a49e78ee2d19af099623c</uuid>
+                    <name>masterCircuitTwoVoltage</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.3.2.4.0</snmp_oid>
+                    <key>PDU.masterCircuitTwoVoltage</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>В</units>
+                    <description>The voltage of circuit two</description>
+                    <tags>
+                        <tag>
+                            <tag>Voltage</tag>
+                            <value>Входное напряжение</value>
+                        </tag>
+                        <tag>
+                            <tag>С2</tag>
+                            <value>Параметры контура розеток 22-42</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>5c1abc89c8f448468107da51264fc0bd</uuid>
+                    <name>masterFrequency</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.1.6.0</snmp_oid>
+                    <key>PDU.masterFrequency</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>Гц</units>
+                    <description>This is device frequency</description>
+                    <tags>
+                        <tag>
+                            <tag>Information</tag>
+                            <value>Общая информация устройства</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>31fd776b5dcb4d59b98b1bf2db6b66a7</uuid>
+                    <name>masterMacAdress</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.1.4.0</snmp_oid>
+                    <key>PDU.masterMacAdress</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>CHAR</value_type>
+                    <description>This is device MAC adress</description>
+                    <tags>
+                        <tag>
+                            <tag>Information</tag>
+                            <value>Общая информация устройства</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>bfbea71dc5e84af892a3d28bc43a0cf9</uuid>
+                    <name>masterName</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.1.1.0</snmp_oid>
+                    <key>PDU.masterName</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>TEXT</value_type>
+                    <description>This is the first device.</description>
+                    <tags>
+                        <tag>
+                            <tag>Information</tag>
+                            <value>Общая информация устройства</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>10c230be14054f1bb7edb55425da5380</uuid>
+                    <name>masterPhaseOneCurrent</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.1.0</snmp_oid>
+                    <key>PDU.masterPhaseOneCurrent</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>FLOAT</value_type>
+                    <units>А</units>
+                    <description>The current of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>88868ffeac4e41689c0e8244ac3f3e66</uuid>
+                    <name>masterPhaseOneCurrentMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.9.0</snmp_oid>
+                    <key>PDU.masterPhaseOneCurrentMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The max current of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>d39cf3e708e647e99f3012845da4e2f6</uuid>
+                    <name>masterPhaseOneCurrentMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.8.0</snmp_oid>
+                    <key>PDU.masterPhaseOneCurrentMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The max critical current of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>caafc1ed716441008eb43aed66bc281a</uuid>
+                    <name>masterPhaseOneCurrentMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.6.0</snmp_oid>
+                    <key>PDU.masterPhaseOneCurrentMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The min current of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>fe4697f67a27454aa805674134f76c2f</uuid>
+                    <name>masterPhaseOneCurrentMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.7.0</snmp_oid>
+                    <key>PDU.masterPhaseOneCurrentMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>А</units>
+                    <description>The min critical current of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>0374b07a3b00497fadd3b24ee7963bb0</uuid>
+                    <name>masterPhaseOneEnergy</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.5.0</snmp_oid>
+                    <key>PDU.masterPhaseOneEnergy</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>кВТ</units>
+                    <description>The energy of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Energy</tag>
+                            <value>Энергопотребление</value>
+                        </tag>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>c4c5abd50aa943ddb914668babbe6594</uuid>
+                    <name>masterPhaseOnePower</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.3.0</snmp_oid>
+                    <key>PDU.masterPhaseOnePower</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>ВА</units>
+                    <description>The power of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                        <tag>
+                            <tag>Power</tag>
+                            <value>Полная мощность</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>c1819f871e1944a89a8acc66a9b603b6</uuid>
+                    <name>masterPhaseOnePowerfactor</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.4.0</snmp_oid>
+                    <key>PDU.masterPhaseOnePowerfactor</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>FLOAT</value_type>
+                    <description>The power factor of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                        <tag>
+                            <tag>Powerfactor</tag>
+                            <value>Коэффициент мощности (cos φ)</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>6e602d834f7846c584125f69e0fbe4bf</uuid>
+                    <name>masterPhaseOneVoltage</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.2.0</snmp_oid>
+                    <key>PDU.masterPhaseOneVoltage</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>В</units>
+                    <description>The voltage of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                        <tag>
+                            <tag>Voltage</tag>
+                            <value>Входное напряжение</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>86513c0921384af594a4bb870a37554e</uuid>
+                    <name>masterPhaseOneVoltageMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.13.0</snmp_oid>
+                    <key>PDU.masterPhaseOneVoltageMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>В</units>
+                    <description>The max voltage of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                        <tag>
+                            <tag>Voltage</tag>
+                            <value>Входное напряжение</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>94ae58730d7c4131bb06a5717a79efab</uuid>
+                    <name>masterPhaseOneVoltageMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.12.0</snmp_oid>
+                    <key>PDU.masterPhaseOneVoltageMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>В</units>
+                    <description>The max critical of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                        <tag>
+                            <tag>Voltage</tag>
+                            <value>Входное напряжение</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>7ccf537fa2df4ea08df865836e8ddd08</uuid>
+                    <name>masterPhaseOneVoltageMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.10.0</snmp_oid>
+                    <key>PDU.masterPhaseOneVoltageMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>В</units>
+                    <description>The min voltage of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                        <tag>
+                            <tag>Voltage</tag>
+                            <value>Входное напряжение</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>7615cd20a3bc44ef9324d47c1d318c6e</uuid>
+                    <name>masterPhaseOneVoltageMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.2.1.11.0</snmp_oid>
+                    <key>PDU.masterPhaseOneVoltageMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <units>В</units>
+                    <description>The min critical voltage of phase one</description>
+                    <tags>
+                        <tag>
+                            <tag>Phase</tag>
+                            <value>Суммарные данные всего PDU</value>
+                        </tag>
+                        <tag>
+                            <tag>Voltage</tag>
+                            <value>Входное напряжение</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>aad6e4d5b45c47329af33d3da08e91b0</uuid>
+                    <name>masterRunTime</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>walk[.1.3.6.1.4.1.30966.7.1.1.8]</snmp_oid>
+                    <key>PDU.masterRunTime</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>TEXT</value_type>
+                    <description>This is device running time</description>
+                    <preprocessing>
+                        <step>
+                            <type>REGEX</type>
+                            <parameters>
+                                <parameter>(\d+)min</parameter>
+                                <parameter>\1</parameter>
+                            </parameters>
+                        </step>
+                        <step>
+                            <type>JAVASCRIPT</type>
+                            <parameters>
+                                <parameter>return (Number(value))</parameter>
+                            </parameters>
+                        </step>
+                        <step>
+                            <type>JAVASCRIPT</type>
+                            <parameters>
+                                <parameter>value = parseInt(value);
+
+    if (isNaN(value) || value &lt; 0) {
+        return &quot;Invalid&quot;;
+    }
+
+    var totalHours = Math.floor(value / 60);
+    var minutes = value % 60;
+    var seconds = 0;
+
+    var days = Math.floor(totalHours / 24);
+    var hours = totalHours % 24;
+
+    function pad(num) {
+        return num &lt; 10 ? '0' + num : num;
+    }
+
+    var h = pad(hours);
+    var m = pad(minutes);
+    var s = pad(seconds);
+
+    return days + 'd ' + h + 'h ' + m + 'min ' + s + 'sec ';</parameter>
+                            </parameters>
+                        </step>
+                    </preprocessing>
+                    <tags>
+                        <tag>
+                            <tag>Information</tag>
+                            <value>Общая информация устройства</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>a4429d2cac4743c0abdde9beea15ebfa</uuid>
+                    <name>masterSensorDoor</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.5.0</snmp_oid>
+                    <key>PDU.masterSensorDoor</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>The door sensor one</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>c33ab128dda841439ac2444608e51641</uuid>
+                    <name>masterSensorHumidityOne</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.3.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityOne</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the humidity of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>b8f6241979fb44be960d92efee61db74</uuid>
+                    <name>masterSensorHumidityOneMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.20.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityOneMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max humidity of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>b93bb3bec08a43ac89fab52e2f8ecaa5</uuid>
+                    <name>masterSensorHumidityOneMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.19.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityOneMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max critical humidity of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>4216cd3402bc4e0f919a1d734abf0f06</uuid>
+                    <name>masterSensorHumidityOneMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.17.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityOneMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the min humidity of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>37287bb805a941e3a78e2e6f6a785546</uuid>
+                    <name>masterSensorHumidityOneMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.18.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityOneMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the min critical humidity of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>503d3685f672460d983e9be08bbbb40e</uuid>
+                    <name>masterSensorHumidityTwo</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.4.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityTwo</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the humidity of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>a6890ad5415c47bd897a4a9990bf3a9e</uuid>
+                    <name>masterSensorHumidityTwoMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.24.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityTwoMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max humidity of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>630fa360d4644d969d346460f794052d</uuid>
+                    <name>masterSensorHumidityTwoMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.23.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityTwoMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max critical humidity of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>b8cc6c22a7bf4c0da3eda65c2b0e3fa3</uuid>
+                    <name>masterSensorHumidityTwoMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.21.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityTwoMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the min humidity of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>08212f01f5ba4a63a9d2c843de7d522c</uuid>
+                    <name>masterSensorHumidityTwoMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.22.0</snmp_oid>
+                    <key>PDU.masterSensorHumidityTwoMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the min critical humidity of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>fd95d646929c4da2bbee37c8bfd16bf8</uuid>
+                    <name>masterSensorSmoke</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.7.0</snmp_oid>
+                    <key>PDU.masterSensorSmoke</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>The smoke sensor</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>7b7be581de574908bf4aa4cb24501009</uuid>
+                    <name>masterSensorTemperatureOne</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.1.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureOne</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the temperature of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>19c9f42b5bf4421090d84c66d6d9b6b4</uuid>
+                    <name>masterSensorTemperatureOneMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.12.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureOneMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max temperature of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>12d96c2360e9456496931e4aad7777e5</uuid>
+                    <name>masterSensorTemperatureOneMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.11.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureOneMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max critical temperature of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>30bf9a1354c84287b52d1e027f1408b6</uuid>
+                    <name>masterSensorTemperatureOneMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.9.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureOneMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the min temperature of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>fb6db68dd63544ce911810812707e0af</uuid>
+                    <name>masterSensorTemperatureOneMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.10.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureOneMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the min critical temperature of sensor one.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>a7a382f996d14c47946eeb417207732d</uuid>
+                    <name>masterSensorTemperatureTwo</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.2.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureTwo</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the temperature of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>679a6ff3d88749ce86a806f9a835ea92</uuid>
+                    <name>masterSensorTemperatureTwoMax</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.16.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureTwoMax</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max temperature of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>efa39bf4d417459f9b59f3d881df81c7</uuid>
+                    <name>masterSensorTemperatureTwoMaxCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.15.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureTwoMaxCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the max critical temperature of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>58dfc5bc8ed944df955047016b1a554e</uuid>
+                    <name>masterSensorTemperatureTwoMin</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.13.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureTwoMin</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the temperature of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>602223d5205547429509eff188927fd7</uuid>
+                    <name>masterSensorTemperatureTwoMinCritical</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.14.0</snmp_oid>
+                    <key>PDU.masterSensorTemperatureTwoMinCritical</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>This is the min critical temperature of sensor two.</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>b775ae41cf2c4c8c996f9ecde6efd4ce</uuid>
+                    <name>masterSensorWater</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.4.8.0</snmp_oid>
+                    <key>PDU.masterSensorWater</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <description>The water sensor</description>
+                    <tags>
+                        <tag>
+                            <tag>Sensors</tag>
+                            <value>Датчики</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>8c8fe3fa6485490481a401e5b20d72f0</uuid>
+                    <name>masterType</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.1.2.0</snmp_oid>
+                    <key>PDU.masterType</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>TEXT</value_type>
+                    <description>This is device type</description>
+                    <tags>
+                        <tag>
+                            <tag>Information</tag>
+                            <value>Общая информация устройства</value>
+                        </tag>
+                    </tags>
+                </item>
+                <item>
+                    <uuid>760e8ef5027a4590ba6b4f9dab50c6eb</uuid>
+                    <name>masterVison</name>
+                    <type>SNMP_AGENT</type>
+                    <snmp_oid>.1.3.6.1.4.1.30966.7.1.1.5.0</snmp_oid>
+                    <key>PDU.masterVison</key>
+                    <delay>60</delay>
+                    <history>90d</history>
+                    <value_type>CHAR</value_type>
+                    <description>This is device vison</description>
+                    <tags>
+                        <tag>
+                            <tag>Information</tag>
+                            <value>Общая информация устройства</value>
+                        </tag>
+                    </tags>
+                </item>
+            </items>
+        </template>
+    </templates>
+    <graphs>
+        <graph>
+            <uuid>546f8b7e33f043e18b4005d9f905f32e</uuid>
+            <name>Общая нагрузка в Амперах с 1 по 21 розетку</name>
+            <yaxismax>16</yaxismax>
+            <ymin_type_1>FIXED</ymin_type_1>
+            <ymax_type_1>FIXED</ymax_type_1>
+            <graph_items>
+                <graph_item>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>FF0000</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitOneCurrentMax</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>1</sortorder>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>00FF00</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitOneCurrent</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>2</sortorder>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>9C27B0</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitOneCurrentMaxCritical</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>4fa1d283c08848b9ad77aadb8ad8915a</uuid>
+            <name>Общая нагрузка в Амперах с 22 по 42 розетку</name>
+            <yaxismax>16</yaxismax>
+            <ymin_type_1>FIXED</ymin_type_1>
+            <ymax_type_1>FIXED</ymax_type_1>
+            <graph_items>
+                <graph_item>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>FF0000</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitTwoCurrentMax</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>1</sortorder>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>00FF00</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitTwoCurrent</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>2</sortorder>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>9C27B0</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitTwoCurrentMaxCritical</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>294390e5bc564a1faf64d4d8a8a1fed7</uuid>
+            <name>Общая нагрузка в Вольт-Амперах с 1 по 21 розетку</name>
+            <yaxismax>0</yaxismax>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>1A7C11</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitOnePower</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>23c204d7befc4309833109228fc7360c</uuid>
+            <name>Общая нагрузка в Вольт-Амперах с 22 по 42 розетку</name>
+            <yaxismax>0</yaxismax>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>1A7C11</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitTwoPower</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>746438d948ac44d6afd3183e3c733424</uuid>
+            <name>Общее входное напряжение с 1 по 21 розетку</name>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>1A7C11</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitOneVoltage</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>6348ee7041d54046831319b4153a751f</uuid>
+            <name>Общее входное напряжение с 22 по 42 розетку</name>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>1A7C11</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitTwoVoltage</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>1da2ac88d07849d0ba2fd1681f370487</uuid>
+            <name>Общее потребление энергии с 1 по 21 розетку</name>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>90CAF9</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitOneEnergy</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>68af5fc5c49e48aaa5b55b65e6b98efb</uuid>
+            <name>Общее потребление энергии с 22 по 42 розетку</name>
+            <yaxismax>0</yaxismax>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>90CAF9</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterCircuitTwoEnergy</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>09e636d8660743eb8d004c2fbf0c2b19</uuid>
+            <name>Суммарная нагрузка в Амперах</name>
+            <yaxismax>16</yaxismax>
+            <ymin_type_1>FIXED</ymin_type_1>
+            <ymax_type_1>FIXED</ymax_type_1>
+            <graph_items>
+                <graph_item>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>FF0000</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneCurrentMax</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>1</sortorder>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>00FF00</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneCurrent</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>2</sortorder>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>9C27B0</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneCurrentMaxCritical</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>a992e21098b4417ea8e68f1f6992c8d1</uuid>
+            <name>Суммарная нагрузка в Вольт-Амперах</name>
+            <yaxismax>0</yaxismax>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>1A7C11</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOnePower</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>a5d227cd93f8458c9bdfd34416d1fd86</uuid>
+            <name>Суммарное входное напряжение</name>
+            <yaxismax>0</yaxismax>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>1A7C11</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneVoltage</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>1</sortorder>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>274482</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneVoltageMax</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>2</sortorder>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>F63100</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneVoltageMaxCritical</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>3</sortorder>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>2774A4</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneVoltageMin</key>
+                    </item>
+                </graph_item>
+                <graph_item>
+                    <sortorder>4</sortorder>
+                    <drawtype>BOLD_LINE</drawtype>
+                    <color>A54F10</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneVoltageMinCritical</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+        <graph>
+            <uuid>0dbf896408204c8ab0173554c8f3f40a</uuid>
+            <name>Суммарное потребление энергии</name>
+            <yaxismax>0</yaxismax>
+            <graph_items>
+                <graph_item>
+                    <drawtype>GRADIENT_LINE</drawtype>
+                    <color>90CAF9</color>
+                    <calc_fnc>ALL</calc_fnc>
+                    <item>
+                        <host>ZPDU_v2</host>
+                        <key>PDU.masterPhaseOneEnergy</key>
+                    </item>
+                </graph_item>
+            </graph_items>
+        </graph>
+    </graphs>
+</zabbix_export>
